@@ -4,6 +4,8 @@ REST API for [Brainly](../brainly-frontend) — a "second brain" app for saving 
 
 Express 5 + TypeScript + MongoDB (Mongoose), JWT auth, bcrypt password hashing.
 
+**Live API:** https://brainly-api-v2v0.onrender.com · health check: [`/api/v1/health`](https://brainly-api-v2v0.onrender.com/api/v1/health)
+
 ## Quick start
 
 ```bash
