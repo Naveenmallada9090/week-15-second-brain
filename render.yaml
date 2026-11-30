@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: brainly-api
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_PASSWORD
+        generateValue: true

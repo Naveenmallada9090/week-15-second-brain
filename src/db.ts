@@ -29,6 +29,7 @@ const ContentSchema = new Schema({
     link: String,
     tags: [{type: mongoose.Types.ObjectId, ref: "Tag"}],
     type: String,
+    pinned: {type: Boolean, default: false},
     userId: {type: mongoose.Types.ObjectId, ref: "User", required: true },
 });
 

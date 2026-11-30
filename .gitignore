@@ -1,4 +1,7 @@
 node_modules
 dist
+*.tsbuildinfo
+frontend
 .env
 .env.*.local
+*.log
